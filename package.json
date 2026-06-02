@@ -10,7 +10,7 @@
     "build": "tsc -p tsconfig.json",
     "dev": "tsx src/cli.ts",
     "lint": "tsc -p tsconfig.json --noEmit",
-    "test": "npm run build && node --test \"dist/tests/**/*.test.js\"",
+    "test": "npm run build && node --test dist/tests/unit/commandResolver.test.js dist/tests/unit/config.test.js dist/tests/unit/frameworkDetector.test.js dist/tests/unit/outputManager.test.js dist/tests/unit/safety.test.js dist/tests/integration/analysisOutput.test.js",
     "prepack": "npm run build"
   },
   "files": [
