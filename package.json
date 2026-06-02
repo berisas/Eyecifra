@@ -1,0 +1,44 @@
+{
+  "name": "codetovid",
+  "version": "0.1.0",
+  "description": "Local CLI that analyzes web apps, explores them in Playwright, records a demo, and writes feature reports.",
+  "type": "module",
+  "bin": {
+    "codetovid": "./dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test \"dist/tests/**/*.test.js\"",
+    "prepack": "npm run build"
+  },
+  "files": [
+    "dist/src",
+    "docs/guides",
+    "docs/reference",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "package.json"
+  ],
+  "keywords": [
+    "cli",
+    "playwright",
+    "feature-report",
+    "video"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.15.0",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

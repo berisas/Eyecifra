@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.easy/
+
+# CodeToVideo generated artifacts
+codetovid-output/
+codetovidOutputs/
+**/codetovid-output/
+**/codetovidOutputs/
+**/videos/raw/
+**/videos/*.webm
+**/screenshots/
+**/RUN_REPORT.json
+**/FEATURES.md
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+.vscode/
+.idea/

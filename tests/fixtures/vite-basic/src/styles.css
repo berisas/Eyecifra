@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f7f8fa;
+  color: #15171a;
+}
+
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+a {
+  color: #1457d9;
+  font-weight: 700;
+}
+
+input {
+  display: block;
+  margin-top: 8px;
+  padding: 10px;
+  min-width: 260px;
+}
+
+button {
+  margin-right: 12px;
+  padding: 10px 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+article {
+  background: white;
+  border: 1px solid #d9dde5;
+  border-radius: 8px;
+  padding: 18px;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "react-router-basic-fixture",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.23.0"
+  },
+  "scripts": {
+    "start": "vite"
+  }
+}
